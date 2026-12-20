@@ -1,4 +1,10 @@
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/witty-owl-29/coral-post-sunset-to-aurora/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/witty-owl-29/coral-post-sunset-to-aurora/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
 # CORAL POST V5 — Sunset to Aurora Mail Run
+
+Bounty page: https://make.fun/bounty/best-flight-game-20261219-1200
 
 Fly the little red biplane **CP-9** across 9 coral islands before the aurora
 fades. Drop **54 mail pods**, thread **18 gold rings** for chain ×3, skim the
